@@ -1880,43 +1880,145 @@ textarea {
 
 /* =========================================
    RESPONSIVE — TABLET / MOBILE (<= 768px)
+   Clean, white-dominant mobile-first layout
 ========================================= */
 @media (max-width: 768px) {
-  .hero-section {
-    padding: 148px 0 136px;
-    min-height: 560px;
+  .container {
+    padding: 0 16px;
   }
 
-  /* Overlay diratakan untuk tampilan hero centered pada mobile */
+  .site-header {
+    padding: 10px 0 6px;
+  }
+
+  .nav-shell {
+    height: 60px;
+    padding: 0 14px;
+    border-radius: 14px;
+    background-color: rgba(255, 255, 255, 0.98);
+  }
+
+  .brand-text {
+    font-size: 0.9rem;
+    letter-spacing: 0.03em;
+  }
+
+  .menu-toggle {
+    width: 44px;
+    height: 44px;
+  }
+
+  .mobile-nav-link {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+
+  /* Bright, white-dominant mobile Hero with framed fleet photo */
+  .hero-section {
+    margin-top: 0;
+    padding: 12px 0 32px;
+    min-height: auto;
+    display: block;
+    background-color: var(--color-white);
+  }
+
+  .hero-backdrop {
+    position: relative;
+    height: 220px;
+    margin: 0 16px 20px;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    box-shadow: 0 10px 28px rgba(11, 37, 69, 0.1);
+  }
+
+  .hero-bg-image {
+    object-position: center 62%;
+  }
+
   .hero-overlay {
     background: linear-gradient(
       180deg,
-      rgba(11, 37, 69, 0.75) 0%,
-      rgba(11, 37, 69, 0.68) 55%,
-      rgba(11, 37, 69, 0.82) 100%
+      rgba(11, 37, 69, 0.03) 0%,
+      rgba(11, 37, 69, 0.14) 100%
     );
   }
 
   .hero-content {
     max-width: 100%;
-    padding: 0 8px;
+    padding: 0;
+    color: var(--color-navy);
+    text-align: left;
+    align-items: flex-start;
+  }
+
+  .hero-eyebrow {
+    background-color: #EAF4FD;
+    border-color: #BAD6FA;
+    color: var(--color-primary);
+    font-size: 0.7rem;
+    padding: 6px 12px;
+    margin-bottom: 12px;
   }
 
   .hero-title {
-    font-size: clamp(2rem, 7vw, 2.75rem);
+    color: var(--color-navy);
+    text-shadow: none;
+    font-size: clamp(1.72rem, 7.2vw, 2.25rem);
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 12px;
   }
 
   .hero-description {
-    font-size: 0.98rem;
-    max-width: 480px;
+    color: var(--color-text-muted);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .hero-cta-group {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+    max-width: 100%;
+    min-height: 48px;
+    justify-content: center;
+  }
+
+  .hero-cta-group .btn-outline-light,
+  .hero-cta-group .btn-glass {
+    background-color: var(--color-bg-light);
+    color: var(--color-navy);
+    border: 1.5px solid var(--color-border);
+    backdrop-filter: none;
+    box-shadow: none;
+  }
+
+  .hero-cta-group .btn-outline-light:hover,
+  .hero-cta-group .btn-glass:hover {
+    background-color: #EAF4FD;
+    border-color: var(--color-primary);
+    color: var(--color-primary);
   }
 
   .search-panel-section {
-    margin-top: -46px;
+    margin-top: 0;
+    padding: 8px 0 36px;
+    background-color: var(--color-white);
   }
 
   .search-panel-card {
-    padding: 20px 18px;
+    padding: 18px 16px;
+    border-radius: var(--radius-md);
+    box-shadow: 0 8px 24px rgba(11, 37, 69, 0.06);
   }
 
   .search-grid {
@@ -1926,88 +2028,37 @@ textarea {
 
   .benefits-bar {
     grid-template-columns: 1fr;
-    gap: 16px;
-    padding: 18px;
+    gap: 14px;
+    padding: 16px;
+    background-color: #F8FAFC;
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
   }
 
   .section {
-    padding: 64px 0;
+    padding: 48px 0;
+    background-color: var(--color-white);
+  }
+
+  .section-light {
+    background-color: #F8FAFC;
   }
 
   .section-header {
-    margin-bottom: 32px;
+    margin-bottom: 24px;
   }
 
-  .booking-card {
-    padding: 26px 20px;
+  .section-title {
+    font-size: clamp(1.45rem, 5.5vw, 1.85rem);
+    line-height: 1.25;
   }
 
-  .form-grid {
-    grid-template-columns: 1fr;
-    gap: 16px;
+  .section-subtitle {
+    font-size: 0.94rem;
+    line-height: 1.6;
   }
 
-  .testimonial-header-row {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .testimonial-track {
-    grid-auto-columns: 86%;
-  }
-
-  .about-grid {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
-
-  .maps-iframe {
-    height: 320px;
-  }
-
-  .final-cta-section {
-    padding: 64px 0;
-  }
-
-  .footer-grid {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
-}
-
-/* =========================================
-   RESPONSIVE — MOBILE (<= 520px)
-========================================= */
-@media (max-width: 520px) {
-  .container {
-    padding: 0 16px;
-  }
-
-  .nav-shell {
-    height: 62px;
-    padding: 0 14px;
-  }
-
-  .hero-title {
-    font-size: clamp(1.75rem, 8.5vw, 2.3rem);
-    letter-spacing: -0.015em;
-  }
-
-  .hero-description {
-    font-size: 0.92rem;
-  }
-
-  .hero-cta-group {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .hero-cta-group .btn {
-    width: 100%;
-    max-width: 320px;
-  }
-
-  /* Elegant horizontal swipe layout for Popular Routes on mobile */
+  /* Horizontal swipe layout for Popular Routes on mobile */
   .routes-grid {
     display: grid;
     grid-template-columns: none;
@@ -2016,17 +2067,8 @@ textarea {
     overflow-x: auto;
     scroll-snap-type: x mandatory;
     gap: 14px;
-    padding: 12px 6px 18px;
+    padding: 8px 2px 16px;
     scrollbar-width: none;
-  }
-
-  .final-cta-actions {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .final-cta-actions .btn {
-    width: 100%;
   }
 
   .routes-grid::-webkit-scrollbar {
@@ -2043,8 +2085,127 @@ textarea {
     gap: 14px;
   }
 
+  .booking-card {
+    padding: 22px 16px;
+    border-radius: var(--radius-md);
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    font-size: 16px;
+    min-height: 48px;
+  }
+
+  .form-actions .btn {
+    width: 100%;
+    min-height: 50px;
+  }
+
+  .invoice-card {
+    padding: 20px 16px;
+    border-radius: var(--radius-md);
+  }
+
+  .testimonial-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .testimonial-track {
+    grid-auto-columns: 86%;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
   .about-actions .btn {
     width: 100%;
+    min-height: 48px;
+  }
+
+  .maps-iframe {
+    height: 300px;
+  }
+
+  /* Clean light Final CTA & Footer on mobile */
+  .final-cta-section {
+    padding: 48px 0;
+    background: linear-gradient(180deg, #F4F8FC 0%, #EAF4FD 100%);
+    color: var(--color-navy);
+    border-top: 1px solid var(--color-border);
+  }
+
+  .final-cta-title {
+    color: var(--color-navy);
+    font-size: clamp(1.45rem, 6vw, 1.85rem);
+  }
+
+  .final-cta-description {
+    color: var(--color-text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 22px;
+  }
+
+  .final-cta-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .final-cta-actions .btn {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .final-cta-actions .btn-outline-light {
+    background-color: var(--color-white);
+    color: var(--color-navy);
+    border: 1.5px solid var(--color-border);
+  }
+
+  .site-footer {
+    background-color: #F8FAFC;
+    color: var(--color-text-muted);
+    border-top: 1px solid var(--color-border);
+    padding: 44px 0 104px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding-bottom: 28px;
+    border-bottom-color: var(--color-border);
+  }
+
+  .brand-logo-footer .brand-text,
+  .footer-heading {
+    color: var(--color-navy);
+  }
+
+  .footer-description {
+    color: var(--color-text-muted);
+    max-width: 100%;
+  }
+
+  .footer-links a,
+  .contact-value {
+    color: var(--color-text);
+  }
+
+  .contact-label {
+    color: var(--color-primary);
+  }
+
+  .copyright {
+    color: var(--color-text-muted);
   }
 
   .floating-wa {
@@ -2052,5 +2213,23 @@ textarea {
     bottom: 16px;
     height: 46px;
     padding: 0 16px;
+  }
+}
+
+/* =========================================
+   RESPONSIVE — COMPACT MOBILE (<= 380px)
+========================================= */
+@media (max-width: 380px) {
+  .container {
+    padding: 0 14px;
+  }
+
+  .hero-backdrop {
+    height: 196px;
+    margin: 0 14px 18px;
+  }
+
+  .routes-grid {
+    grid-auto-columns: 88%;
   }
 }
