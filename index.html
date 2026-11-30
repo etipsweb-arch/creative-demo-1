@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CREATIVE DEMO 1 — Airport Transfer &amp; Private Transportation</title>
+  <meta
+    name="description"
+    content="Nikmati perjalanan dari dan menuju bandara yang nyaman, aman, dan tepat waktu bersama CREATIVE DEMO 1. Solusi transportasi praktis untuk setiap perjalanan Anda."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- HEADER / FLOATING NAVIGATION -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <div class="nav-shell">
+        <a href="#beranda" class="brand-logo" aria-label="CREATIVE DEMO 1 Beranda">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="28" height="28" rx="8" fill="#1672E8" />
+              <path
+                d="M7.5 18.5C11.5 15.2 15.8 13.5 21 12.2M21 12.2L17.2 9.5M21 12.2L18.4 16.2"
+                stroke="#FFFFFF"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path d="M7 20.5H21" stroke="#49A9E8" stroke-width="1.75" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-text">CREATIVE DEMO 1</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navigasi Utama">
+          <a href="#beranda" class="nav-link active">Beranda</a>
+          <a href="#rute-layanan" class="nav-link">Rute &amp; Layanan</a>
+          <a href="#keunggulan" class="nav-link">Keunggulan</a>
+          <a href="#testimoni" class="nav-link">Testimoni</a>
+          <a href="#cara-pesan" class="nav-link">Cara Pesan</a>
+          <a href="#tentang-kami" class="nav-link">Tentang Kami</a>
+          <a href="#maps" class="nav-link">Maps</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#booking" class="btn btn-primary btn-sm header-cta">PESAN SEKARANG</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-nav" id="mobile-nav" hidden>
+        <div class="mobile-nav-inner">
+          <a href="#beranda" class="mobile-nav-link">Beranda</a>
+          <a href="#rute-layanan" class="mobile-nav-link">Rute &amp; Layanan</a>
+          <a href="#keunggulan" class="mobile-nav-link">Keunggulan</a>
+          <a href="#testimoni" class="mobile-nav-link">Testimoni</a>
+          <a href="#cara-pesan" class="mobile-nav-link">Cara Pesan</a>
+          <a href="#tentang-kami" class="mobile-nav-link">Tentang Kami</a>
+          <a href="#maps" class="mobile-nav-link">Maps</a>
+          <a href="#booking" class="btn btn-primary btn-block mobile-nav-cta">PESAN SEKARANG</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION — AIRPORT TRANSFER -->
+    <section class="hero-section" id="beranda">
+      <div class="hero-backdrop">
+        <img
+          src="assets/images/hero-car-custom.jpg"
+          alt="Armada kendaraan CREATIVE DEMO 1 — Innova, Hiace, Avanza, Ertiga di Bandara Juanda"
+          class="hero-bg-image"
+          width="1440"
+          height="760"
+          fetchpriority="high"
+        />
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="hero-eyebrow">AIRPORT TRANSFER &amp; PRIVATE TRANSPORTATION</span>
+          <h1 class="hero-title">
+            Solusi Perjalanan Terbaik
+            <span class="hero-title-highlight">Dimulai dari Sini.</span>
+          </h1>
+          <p class="hero-description">
+            Nikmati perjalanan dari dan menuju bandara yang nyaman, aman, dan tepat waktu bersama
+            CREATIVE DEMO 1. Solusi transportasi praktis untuk setiap perjalanan Anda.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#booking" class="btn btn-primary btn-lg">PESAN SEKARANG</a>
+            <a href="#rute-layanan" class="btn btn-glass btn-lg">JELAJAHI RUTE</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLOATING ROUTE SEARCH & PRICE PANEL -->
+    <section class="search-panel-section" aria-label="Pencarian Rute dan Harga">
+      <div class="container">
+        <div class="search-panel-card">
+          <div class="search-panel-header">
+            <h2 class="search-panel-title">Cek Rute &amp; Harga</h2>
+            <span class="search-panel-subtitle">Pilih rute dan jadwal untuk melihat estimasi tarif awal</span>
+          </div>
+
+          <form id="hero-search-form" novalidate>
+            <div class="search-grid">
+              <div class="search-field">
+                <label for="search-origin">Penjemputan Dari</label>
+                <input
+                  type="text"
+                  id="search-origin"
+                  name="searchOrigin"
+                  list="route-locations"
+                  placeholder="Contoh: Malang"
+                  required
+                />
+                <span class="field-error" id="error-search-origin" role="alert"></span>
+              </div>
+
+              <div class="search-field">
+                <label for="search-destination">Tujuan</label>
+                <input
+                  type="text"
+                  id="search-destination"
+                  name="searchDestination"
+                  list="route-locations"
+                  placeholder="Contoh: Bandara Juanda"
+                  required
+                />
+                <span class="field-error" id="error-search-destination" role="alert"></span>
+              </div>
+
+              <div class="search-field">
+                <label for="search-date">Tanggal Penjemputan</label>
+                <input
+                  type="date"
+                  id="search-date"
+                  name="searchDate"
+                  required
+                />
+                <span class="field-error" id="error-search-date" role="alert"></span>
+              </div>
+
+              <div class="search-field">
+                <label for="search-time">Jam Pilihan</label>
+                <input
+                  type="time"
+                  id="search-time"
+                  name="searchTime"
+                  required
+                />
+                <span class="field-error" id="error-search-time" role="alert"></span>
+              </div>
+
+              <div class="search-action">
+                <button type="submit" class="btn btn-primary btn-lg search-submit-btn">
+                  CEK HARGA / KETERSEDIAAN
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <datalist id="route-locations">
+            <option value="Malang"></option>
+            <option value="Malang Kabupaten"></option>
+            <option value="Batu Kota"></option>
+            <option value="Kota Batu"></option>
+            <option value="Bandara Juanda"></option>
+            <option value="Surabaya"></option>
+            <option value="Yogyakarta"></option>
+          </datalist>
+        </div>
+
+        <!-- THREE COMPACT SERVICE BENEFITS -->
+        <div class="benefits-bar">
+          <div class="benefit-item">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="benefit-title">HARGA TERBAIK</h3>
+              <p class="benefit-text">Pilihan layanan sesuai kebutuhan perjalanan.</p>
+            </div>
+          </div>
+
+          <div class="benefit-item">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 18v-6a9 9 0 0 1 18 0v6" />
+                <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="benefit-title">24/7 SUPPORT ADMIN</h3>
+              <p class="benefit-text">Tim admin siap membantu kebutuhan pemesanan.</p>
+            </div>
+          </div>
+
+          <div class="benefit-item">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                <polyline points="9 22 9 12 15 12 15 22" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="benefit-title">DOOR TO DOOR SERVICE</h3>
+              <p class="benefit-text">Penjemputan dan pengantaran sesuai lokasi perjalanan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR ROUTES — RUTE POPULER -->
+    <section class="section" id="rute-layanan">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-eyebrow">OUR POPULAR ROUTES</span>
+          <h2 class="section-title">Rute Populer</h2>
+          <p class="section-subtitle">
+            Temukan pilihan rute perjalanan favorit dengan layanan transportasi yang nyaman dan praktis.
+          </p>
+        </div>
+
+        <div class="routes-grid" id="routes-grid">
+          <!-- CARD 1: MALANG KOTA - BANDARA JUANDA -->
+          <article class="route-card" data-route-id="malang-juanda">
+            <div class="route-media">
+              <img
+                src="assets/images/route-malang-kota.jpg"
+                alt="Rute Malang Kota – Bandara Juanda bersama CREATIVE DEMO 1"
+                loading="lazy"
+                decoding="async"
+                width="1024"
+                height="1024"
+              />
+              <span class="route-badge">Populer</span>
+            </div>
+            <div class="route-body">
+              <h3 class="route-title">Malang Kota – Bandara Juanda</h3>
+              <p class="route-lead">Door-to-door service</p>
+              <ul class="route-features">
+                <li>Berangkat setiap hari</li>
+                <li>Customer Service ready 24/7</li>
+                <li>Tersedia paket Regular / Private</li>
+                <li>Jadwal keberangkatan dari Malang: 01.00–16.00 WIB</li>
+              </ul>
+              <div class="route-package-selector" role="group" aria-label="Pilih paket layanan Malang Kota – Bandara Juanda">
+                <button type="button" class="package-option is-active" data-package="Regular">
+                  <span class="pkg-name">Regular</span>
+                  <span class="pkg-price">Rp150.000</span>
+                </button>
+                <button type="button" class="package-option" data-package="Private">
+                  <span class="pkg-name">Private</span>
+                  <span class="pkg-price">Rp500.000</span>
+                </button>
+              </div>
+              <button type="button" class="btn btn-primary btn-block route-cta-btn btn-wa-hover">
+                PESAN SEKARANG
+              </button>
+            </div>
+          </article>
+
+          <!-- CARD 2: MALANG KABUPATEN - BANDARA JUANDA -->
+          <article class="route-card" data-route-id="malang-kabupaten-juanda">
+            <div class="route-media">
+              <img
+                src="assets/images/route-malang-kabupaten.jpg"
+                alt="Rute Malang Kabupaten – Bandara Juanda bersama CREATIVE DEMO 1"
+                loading="lazy"
+                decoding="async"
+                width="1024"
+                height="1024"
+              />
+            </div>
+            <div class="route-body">
+              <h3 class="route-title">Malang Kabupaten – Bandara Juanda</h3>
+              <p class="route-lead">Door-to-door service</p>
+              <ul class="route-features">
+                <li>Berangkat setiap hari</li>
+                <li>Customer Service ready 24/7</li>
+                <li>Tersedia paket Regular / Private</li>
+                <li>Jadwal keberangkatan dari Malang: 01.00–16.00 WIB</li>
+              </ul>
+              <div class="route-package-selector" role="group" aria-label="Pilih paket layanan Malang Kabupaten – Bandara Juanda">
+                <button type="button" class="package-option is-active" data-package="Regular">
+                  <span class="pkg-name">Regular</span>
+                  <span class="pkg-price">Rp170.000</span>
+                </button>
+                <button type="button" class="package-option" data-package="Private">
+                  <span class="pkg-name">Private</span>
+                  <span class="pkg-price">Rp600.000</span>
+                </button>
+              </div>
+              <button type="button" class="btn btn-primary btn-block route-cta-btn btn-wa-hover">
+                PESAN SEKARANG
+              </button>
+            </div>
+          </article>
+
+          <!-- CARD 3: BATU KOTA - BANDARA JUANDA -->
+          <article class="route-card" data-route-id="kota-batu-juanda">
+            <div class="route-media">
+              <img
+                src="assets/images/route-batu-kota.jpg"
+                alt="Rute Batu Kota – Bandara Juanda bersama CREATIVE DEMO 1"
+                loading="lazy"
+                decoding="async"
+                width="1024"
+                height="1024"
+              />
+            </div>
+            <div class="route-body">
+              <h3 class="route-title">Batu Kota – Bandara Juanda</h3>
+              <p class="route-lead">Door-to-door service</p>
+              <ul class="route-features">
+                <li>Berangkat setiap hari</li>
+                <li>Customer Service ready 24/7</li>
+                <li>Tersedia paket Regular / Private</li>
+                <li>Jadwal keberangkatan dari Malang: 01.00–16.00 WIB</li>
+              </ul>
+              <div class="route-package-selector" role="group" aria-label="Pilih paket layanan Batu Kota – Bandara Juanda">
+                <button type="button" class="package-option is-active" data-package="Regular">
+                  <span class="pkg-name">Regular</span>
+                  <span class="pkg-price">Rp170.000</span>
+                </button>
+                <button type="button" class="package-option" data-package="Private">
+                  <span class="pkg-name">Private</span>
+                  <span class="pkg-price">Rp600.000</span>
+                </button>
+              </div>
+              <button type="button" class="btn btn-primary btn-block route-cta-btn btn-wa-hover">
+                PESAN SEKARANG
+              </button>
+            </div>
+          </article>
+
+          <!-- CARD 4: CUSTOM TRIP -->
+          <article class="route-card route-card-custom" data-route-id="custom-trip">
+            <div class="route-media">
+              <img
+                src="assets/images/route-custom-trip.jpg"
+                alt="Layanan Custom Trip antar kota CREATIVE DEMO 1"
+                loading="lazy"
+                decoding="async"
+                width="1024"
+                height="1024"
+              />
+              <span class="route-badge route-badge-accent">Fleksibel</span>
+            </div>
+            <div class="route-body">
+              <h3 class="route-title">Custom Trip</h3>
+              <p class="route-lead">Door-to-door service</p>
+              <ul class="route-features">
+                <li>Siap melayani setiap hari</li>
+                <li>Customer Service ready 24/7</li>
+                <li>Bebas request destinasi sesuai keinginan</li>
+                <li>Perjalanan fleksibel sesuai kebutuhan</li>
+              </ul>
+              <div class="route-custom-spacer" aria-hidden="true"></div>
+              <button type="button" class="btn btn-primary btn-block route-custom-btn btn-wa-hover">
+                PESAN SEKARANG
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US — KEUNGGULAN -->
+    <section class="section section-light" id="keunggulan">
+      <div class="container">
+        <div class="section-header centered">
+          <h2 class="section-title">Mengapa Memilih Kami?</h2>
+          <p class="section-subtitle">
+            Kami berkomitmen memberikan pengalaman perjalanan yang nyaman, aman, dan praktis.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <!-- KARTU 1: FASILITAS PERJALANAN LENGKAP -->
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 20h0a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h0" />
+                <path d="M8 18V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v14" />
+                <path d="M10 20h4" />
+                <circle cx="16" cy="20" r="2" />
+                <circle cx="8" cy="20" r="2" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Fasilitas Perjalanan Lengkap</h3>
+            <p class="feature-text">
+              Armada eksekutif Full AC, Reclining Seat (kursi rebah santai), Audio &amp; Karaoke, serta Free Makan 1x &amp; Air Mineral.
+            </p>
+          </article>
+
+          <!-- KARTU 2: ARMADA TERAWAT & PRIMA -->
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" />
+                <circle cx="7" cy="17" r="2" />
+                <path d="M9 17h6" />
+                <circle cx="17" cy="17" r="2" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Armada Terawat &amp; Prima</h3>
+            <p class="feature-text">
+              Unit modern Toyota Hiace Premio, Commuter, Isuzu Elf Long, Kijang Innova &amp; Avanza yang selalu bersih, wangi, dan servis rutin.
+            </p>
+          </article>
+
+          <!-- KARTU 3: PENGIRIMAN PAKET KILAT -->
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+                <path d="m3.3 7 8.7 5 8.7-5" />
+                <path d="M12 22V12" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Pengiriman Paket Kilat</h3>
+            <p class="feature-text">
+              Layanan titip paket same day delivery (sampai di hari yang sama) via travel antar kota dengan tarif murah dan aman.
+            </p>
+          </article>
+
+          <!-- KARTU 4: TRAVEL DOOR TO DOOR -->
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+                <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Travel Door to Door</h3>
+            <p class="feature-text">
+              Dijemput langsung di depan alamat rumah Anda dan diantar sampai alamat tujuan tanpa perlu repot datang ke terminal.
+            </p>
+          </article>
+
+          <!-- KARTU 5: RENTAL & CARTER DROP -->
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 6v6" />
+                <path d="M15 6v6" />
+                <path d="M2 12h19.6" />
+                <path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3" />
+                <circle cx="7" cy="18" r="2" />
+                <path d="M9 18h5" />
+                <circle cx="16" cy="18" r="2" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Rental &amp; Carter Drop</h3>
+            <p class="feature-text">
+              Sewa mobil harian/mingguan dan carter drop satu arah untuk rombongan keluarga, ziarah, dinas kantor, maupun wisata.
+            </p>
+          </article>
+
+          <!-- KARTU 6: TARIF TRANSPARAN & HEMAT -->
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m15 5 6.3 6.3a2.4 2.4 0 0 1 0 3.4L17 19" />
+                <path d="M9.586 5.586A2 2 0 0 0 8.172 5H3a1 1 0 0 0-1 1v5.172a2 2 0 0 0 .586 1.414L8.29 18.29a2.426 2.426 0 0 0 3.42 0l3.58-3.58a2.426 2.426 0 0 0 0-3.42z" />
+                <circle cx="6.5" cy="9.5" r=".5" fill="currentColor" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Tarif Transparan &amp; Hemat</h3>
+            <p class="feature-text">
+              Harga tiket sangat bersaing tanpa biaya tambahan terselubung. Diskon khusus untuk pemesanan pulang-pergi dan rombongan.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW TO BOOK — CARA PESAN -->
+    <section class="section" id="cara-pesan">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-eyebrow">BOOKING GUIDE</span>
+          <h2 class="section-title">Cara Mudah Memesan Perjalanan</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-number">01</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21" />
+                  <line x1="9" y1="3" x2="9" y2="18" />
+                  <line x1="15" y1="6" x2="15" y2="21" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="step-title">Pilih Rute</h3>
+            <p class="step-text">Temukan rute perjalanan sesuai kebutuhan Anda.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-number">02</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2" />
+                  <line x1="7" y1="9" x2="17" y2="9" />
+                  <line x1="7" y1="14" x2="13" y2="14" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="step-title">Pilih Layanan</h3>
+            <p class="step-text">Tentukan paket Regular atau Private.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-number">03</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" />
+                  <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="step-title">Isi Form Booking</h3>
+            <p class="step-text">Lengkapi informasi penjemputan dan perjalanan.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-number">04</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+              </span>
+            </div>
+            <h3 class="step-title">Konfirmasi via WhatsApp</h3>
+            <p class="step-text">Admin akan membantu proses konfirmasi pemesanan Anda.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING FORM — FORM PEMESANAN -->
+    <section class="section section-light" id="booking">
+      <div class="container">
+        <div class="booking-wrapper">
+          <div class="section-header centered">
+            <span class="section-eyebrow">ONLINE RESERVATION</span>
+            <h2 class="section-title">Booking Perjalanan Anda</h2>
+            <p class="section-subtitle">
+              Lengkapi informasi perjalanan Anda. Tim admin kami akan membantu proses pemesanan selanjutnya.
+            </p>
+          </div>
+
+          <div class="booking-layout">
+            <!-- KOLOM KIRI (70%): BOOKING FORM -->
+            <div class="booking-card booking-form-column">
+              <div class="booking-route-summary" id="booking-route-summary" hidden></div>
+
+              <form id="booking-form" novalidate>
+                <div class="form-grid">
+                  <div class="form-field">
+                    <label for="tanggalPenjemputan">Tanggal Penjemputan <span class="required-mark">*</span></label>
+                    <input
+                      type="date"
+                      id="tanggalPenjemputan"
+                      name="tanggalPenjemputan"
+                      required
+                    />
+                    <span class="field-error" id="error-tanggalPenjemputan" role="alert"></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="waktuPenjemputan">Waktu Penjemputan <span class="required-mark">*</span></label>
+                    <input
+                      type="time"
+                      id="waktuPenjemputan"
+                      name="waktuPenjemputan"
+                      required
+                    />
+                    <span class="field-error" id="error-waktuPenjemputan" role="alert"></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="paketLayanan">Paket Layanan <span class="required-mark">*</span></label>
+                    <select id="paketLayanan" name="paketLayanan" required>
+                      <option value="">Pilih paket layanan</option>
+                      <option value="Regular">Regular</option>
+                      <option value="Private">Private</option>
+                    </select>
+                    <span class="field-error" id="error-paketLayanan" role="alert"></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="jumlahPenumpang">Jumlah Penumpang <span class="required-mark">*</span></label>
+                    <input
+                      type="number"
+                      id="jumlahPenumpang"
+                      name="jumlahPenumpang"
+                      min="1"
+                      max="50"
+                      placeholder="Contoh: 2"
+                      required
+                    />
+                    <span class="field-error" id="error-jumlahPenumpang" role="alert"></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="namaLengkap">Nama Lengkap <span class="required-mark">*</span></label>
+                    <input
+                      type="text"
+                      id="namaLengkap"
+                      name="namaLengkap"
+                      placeholder="Masukkan nama lengkap Anda"
+                      autocomplete="name"
+                      required
+                    />
+                    <span class="field-error" id="error-namaLengkap" role="alert"></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="nomorWhatsapp">Nomor WhatsApp <span class="required-mark">*</span></label>
+                    <input
+                      type="tel"
+                      id="nomorWhatsapp"
+                      name="nomorWhatsapp"
+                      placeholder="Contoh: 0812xxxxxxxx"
+                      autocomplete="tel"
+                      required
+                    />
+                    <span class="field-error" id="error-nomorWhatsapp" role="alert"></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="asalKota">Asal Kota <span class="required-mark">*</span></label>
+                    <input
+                      type="text"
+                      id="asalKota"
+                      name="asalKota"
+                      list="route-locations"
+                      placeholder="Contoh: Malang"
+                      required
+                    />
+                    <span class="field-error" id="error-asalKota" role="alert"></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="kotaTujuan">Kota Tujuan <span class="required-mark">*</span></label>
+                    <input
+                      type="text"
+                      id="kotaTujuan"
+                      name="kotaTujuan"
+                      list="route-locations"
+                      placeholder="Contoh: Bandara Juanda"
+                      required
+                    />
+                    <span class="field-error" id="error-kotaTujuan" role="alert"></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="pilihanJalan">Pilihan Jalan <span class="required-mark">*</span></label>
+                    <select id="pilihanJalan" name="pilihanJalan" required>
+                      <option value="">Pilih jalur perjalanan</option>
+                      <option value="Via Toll">Via Toll</option>
+                      <option value="Non-Toll">Non-Toll</option>
+                    </select>
+                    <span class="field-error" id="error-pilihanJalan" role="alert"></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="estimasiHarga">Pengajuan Harga Perjalanan (Rp) <span class="required-mark">*</span></label>
+                    <input
+                      type="text"
+                      id="estimasiHarga"
+                      name="estimasiHarga"
+                      inputmode="numeric"
+                      placeholder="Contoh: Rp 250.000"
+                      autocomplete="off"
+                      required
+                    />
+                    <span class="field-hint">Masukkan nominal pengajuan harga perjalanan Anda.</span>
+                    <span class="field-error" id="error-estimasiHarga" role="alert"></span>
+                  </div>
+
+                  <div class="form-field form-field-full">
+                    <label for="catatan">Catatan <span class="optional-mark">(Opsional)</span></label>
+                    <textarea
+                      id="catatan"
+                      name="catatan"
+                      rows="3"
+                      placeholder="Tambahkan nomor penerbangan, titik temu, atau permintaan khusus lainnya"
+                    ></textarea>
+                  </div>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary btn-lg btn-block" id="submit-booking">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                    </svg>
+                    <span>KIRIM BOOKING VIA WHATSAPP</span>
+                  </button>
+                </div>
+
+                <div class="booking-notice" id="booking-notice" role="status" aria-live="polite" hidden></div>
+              </form>
+            </div>
+
+            <!-- KOLOM KANAN (30%): LIVE INVOICE -->
+            <aside class="invoice-column" aria-label="Ringkasan Live Invoice">
+              <div class="invoice-card" id="live-invoice" aria-live="polite">
+                <div class="invoice-header">
+                  <div>
+                    <span class="invoice-eyebrow">LIVE INVOICE</span>
+                    <h3 class="invoice-title">CREATIVE DEMO 1</h3>
+                  </div>
+                  <span class="invoice-badge" id="invoice-status-badge">Draft</span>
+                </div>
+
+                <div class="invoice-meta">
+                  <div class="invoice-meta-row">
+                    <span>No. Referensi</span>
+                    <strong id="invoice-ref">-</strong>
+                  </div>
+                  <div class="invoice-meta-row">
+                    <span>Tanggal Terbit</span>
+                    <strong id="invoice-issued">-</strong>
+                  </div>
+                </div>
+
+                <div class="invoice-section">
+                  <div class="invoice-section-label">Identitas Pelanggan</div>
+                  <div class="invoice-row">
+                    <span class="invoice-label">Nama</span>
+                    <span class="invoice-value" id="inv-nama">-</span>
+                  </div>
+                  <div class="invoice-row">
+                    <span class="invoice-label">WhatsApp</span>
+                    <span class="invoice-value" id="inv-wa">-</span>
+                  </div>
+                </div>
+
+                <div class="invoice-section">
+                  <div class="invoice-section-label">Rincian Perjalanan</div>
+                  <div class="invoice-row">
+                    <span class="invoice-label">Layanan</span>
+                    <span class="invoice-value" id="inv-layanan">-</span>
+                  </div>
+                  <div class="invoice-row">
+                    <span class="invoice-label">Rute</span>
+                    <span class="invoice-value" id="inv-rute">-</span>
+                  </div>
+                  <div class="invoice-row">
+                    <span class="invoice-label">Jalur</span>
+                    <span class="invoice-value" id="inv-jalan">-</span>
+                  </div>
+                  <div class="invoice-row">
+                    <span class="invoice-label">Tanggal</span>
+                    <span class="invoice-value" id="inv-tanggal">-</span>
+                  </div>
+                  <div class="invoice-row">
+                    <span class="invoice-label">Waktu</span>
+                    <span class="invoice-value" id="inv-waktu">-</span>
+                  </div>
+                  <div class="invoice-row">
+                    <span class="invoice-label">Penumpang</span>
+                    <span class="invoice-value" id="inv-penumpang">-</span>
+                  </div>
+                </div>
+
+                <div class="invoice-pricing">
+                  <div class="invoice-row">
+                    <span class="invoice-label">Harga Diajukan</span>
+                    <span class="invoice-value" id="inv-harga">Rp 0</span>
+                  </div>
+                  <div class="invoice-total-box">
+                    <span class="invoice-total-label">Total Pengajuan Harga</span>
+                    <strong class="invoice-total-amount" id="inv-total">Rp 0</strong>
+                  </div>
+                </div>
+
+                <div class="invoice-footer-note">
+                  Nominal merupakan pengajuan harga pelanggan. Konfirmasi akhir dilakukan bersama admin via WhatsApp.
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL SECTION -->
+    <section class="section" id="testimoni">
+      <div class="container">
+        <div class="testimonial-header-row">
+          <div class="section-header">
+            <span class="section-eyebrow">TESTIMONIAL</span>
+            <h2 class="section-title">Apa Kata Pelanggan Kami?</h2>
+            <p class="section-subtitle">
+              Pengalaman perjalanan yang nyaman menjadi prioritas kami.
+            </p>
+          </div>
+
+          <div class="carousel-controls" aria-label="Kontrol Carousel Testimoni">
+            <button type="button" class="carousel-btn" id="testimonial-prev" aria-label="Testimoni sebelumnya">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <button type="button" class="carousel-btn" id="testimonial-next" aria-label="Testimoni berikutnya">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="testimonial-viewport" id="testimonial-viewport">
+          <div class="testimonial-track" id="testimonial-track">
+            <article class="testimonial-card">
+              <div class="testimonial-top">
+                <div class="star-rating" aria-label="Visual rating demo">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <span class="demo-tag">Contoh Placeholder</span>
+              </div>
+              <p class="testimonial-quote">
+                &ldquo;[Placeholder ulasan pelanggan 1 — area ini siap diisi dengan testimoni asli pelanggan CREATIVE DEMO 1.]&rdquo;
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar" aria-hidden="true">P1</div>
+                <div>
+                  <div class="author-name">Nama Pelanggan (Demo 1)</div>
+                  <div class="author-meta">Rute Airport Transfer</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-top">
+                <div class="star-rating" aria-label="Visual rating demo">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <span class="demo-tag">Contoh Placeholder</span>
+              </div>
+              <p class="testimonial-quote">
+                &ldquo;[Placeholder ulasan pelanggan 2 — area ini siap diisi dengan testimoni asli pelanggan CREATIVE DEMO 1.]&rdquo;
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar" aria-hidden="true">P2</div>
+                <div>
+                  <div class="author-name">Nama Pelanggan (Demo 2)</div>
+                  <div class="author-meta">Layanan Private</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-top">
+                <div class="star-rating" aria-label="Visual rating demo">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <span class="demo-tag">Contoh Placeholder</span>
+              </div>
+              <p class="testimonial-quote">
+                &ldquo;[Placeholder ulasan pelanggan 3 — area ini siap diisi dengan testimoni asli pelanggan CREATIVE DEMO 1.]&rdquo;
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar" aria-hidden="true">P3</div>
+                <div>
+                  <div class="author-name">Nama Pelanggan (Demo 3)</div>
+                  <div class="author-meta">Layanan Regular</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-top">
+                <div class="star-rating" aria-label="Visual rating demo">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <span class="demo-tag">Contoh Placeholder</span>
+              </div>
+              <p class="testimonial-quote">
+                &ldquo;[Placeholder ulasan pelanggan 4 — area ini siap diisi dengan testimoni asli pelanggan CREATIVE DEMO 1.]&rdquo;
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar" aria-hidden="true">P4</div>
+                <div>
+                  <div class="author-name">Nama Pelanggan (Demo 4)</div>
+                  <div class="author-meta">Custom Trip</div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT US — TENTANG KAMI -->
+    <section class="section section-light" id="tentang-kami">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img
+            src="assets/images/about-creative-demo.jpg"
+            alt="Armada Hiace dan pelanggan CREATIVE DEMO 1 siap melakukan perjalanan"
+            class="about-image"
+            loading="lazy"
+            decoding="async"
+            width="1024"
+            height="1024"
+          />
+        </div>
+
+        <div class="about-content">
+          <span class="section-eyebrow">ABOUT CREATIVE DEMO 1</span>
+          <h2 class="section-title">Partner Perjalanan yang Dapat Anda Percaya.</h2>
+          <p class="about-description">
+            CREATIVE DEMO 1 hadir sebagai solusi transportasi untuk perjalanan dari dan menuju bandara serta
+            kebutuhan perjalanan pribadi. Kami mengutamakan kenyamanan, ketepatan waktu, dan kemudahan
+            pemesanan untuk membantu setiap perjalanan menjadi lebih praktis.
+          </p>
+
+          <ul class="about-commitments">
+            <li>
+              <span class="commitment-check" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <span>Pelayanan Profesional</span>
+            </li>
+            <li>
+              <span class="commitment-check" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <span>Perjalanan Nyaman</span>
+            </li>
+            <li>
+              <span class="commitment-check" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <span>Pemesanan Mudah</span>
+            </li>
+          </ul>
+
+          <div class="about-actions">
+            <button type="button" class="btn btn-primary btn-lg" id="about-contact-btn">
+              HUBUNGI KAMI
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAPS SECTION -->
+    <section class="section" id="maps">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-eyebrow">LOCATION &amp; COVERAGE</span>
+          <h2 class="section-title">Lokasi &amp; Area Layanan</h2>
+          <p class="section-subtitle">
+            Temukan lokasi dan informasi perjalanan melalui peta.
+          </p>
+        </div>
+
+        <div class="maps-card" id="maps-container">
+          <!-- Populated dynamically from SITE_CONFIG.mapsEmbedUrl in script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta-section">
+      <div class="container final-cta-inner">
+        <h2 class="final-cta-title">Siap Merencanakan Perjalanan Anda?</h2>
+        <p class="final-cta-description">
+          Konsultasikan kebutuhan perjalanan Anda bersama tim Elroomey. Kami siap membantu perjalanan yang nyaman, fleksibel, dan terpercaya.
+        </p>
+        <div class="final-cta-actions">
+          <button type="button" class="btn btn-whatsapp btn-lg" id="final-cta-consult-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+            <span>KONSULTASI KE ADMIN</span>
+          </button>
+          <a href="#booking" class="btn btn-white btn-lg final-cta-book-btn" id="final-cta-book-btn">
+            PESAN SEKARANG
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#beranda" class="brand-logo brand-logo-footer" aria-label="CREATIVE DEMO 1">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="28" height="28" rx="8" fill="#1672E8" />
+              <path
+                d="M7.5 18.5C11.5 15.2 15.8 13.5 21 12.2M21 12.2L17.2 9.5M21 12.2L18.4 16.2"
+                stroke="#FFFFFF"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path d="M7 20.5H21" stroke="#49A9E8" stroke-width="1.75" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-text">CREATIVE DEMO 1</span>
+        </a>
+        <p class="footer-description">
+          Solusi transportasi airport transfer dan perjalanan pribadi yang nyaman, aman, dan tepat waktu.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Navigasi</h3>
+        <ul class="footer-links">
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#rute-layanan">Rute &amp; Layanan</a></li>
+          <li><a href="#keunggulan">Keunggulan</a></li>
+          <li><a href="#cara-pesan">Cara Pesan</a></li>
+          <li><a href="#tentang-kami">Tentang Kami</a></li>
+          <li><a href="#maps">Maps</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Layanan</h3>
+        <ul class="footer-links">
+          <li><a href="#rute-layanan">Malang – Juanda PP</a></li>
+          <li><a href="#rute-layanan">Malang Kabupaten – Juanda PP</a></li>
+          <li><a href="#rute-layanan">Batu Kota – Juanda PP</a></li>
+          <li><a href="#rute-layanan">Custom Trip</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Kontak</h3>
+        <ul class="footer-contact">
+          <li>
+            <span class="contact-label">WhatsApp</span>
+            <span class="contact-value" id="footer-whatsapp-placeholder">[Nomor WhatsApp Bisnis Belum Dikonfigurasi]</span>
+          </li>
+          <li>
+            <span class="contact-label">Email</span>
+            <span class="contact-value" id="footer-email-placeholder">[Alamat Email Bisnis Belum Dikonfigurasi]</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="copyright">&copy; 2026 CREATIVE DEMO 1. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <button
+    type="button"
+    class="floating-wa"
+    id="floating-wa-btn"
+    aria-label="Hubungi CREATIVE DEMO 1 via WhatsApp"
+    title="Konsultasi via WhatsApp"
+  >
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+    </svg>
+    <span class="floating-wa-label">WhatsApp</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
